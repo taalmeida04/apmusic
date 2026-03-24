@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 10;
+    background-color: #121212;
+    border-bottom: 1px solid #333;
+    width: 100%;
+    
+}
+
+header h2 {
+    font-size: 2rem;
+    margin-left: 110px;
+}
+
+
+
+.grade-musicas {
+    margin-top: 100px; 
+    padding: 30px 90px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding-left: 20px;
+    
+   
+}
+
+.item-musica {
+    text-align: center;
+}
+
+.item-musica img {
+    width: 130px;
+    height: 130px;
+    border-radius: 20px;
+    object-fit: cover;
+    background-color: gray;
+}
+
+.item-musica p {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.voltar img{
+    width: 40px;
+    height: 40px;
+   filter: invert(100%);
+  
+}
+.search-bar {
+  margin-left: 200px;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 5px 10px;
+  width: 350px;
+}
+
+.search-bar input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: rgb(0, 0, 0);
+  padding: 5px;
+}
+/* ...existing code... */
+
+/* Responsivo */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px; /* Ajusta o tamanho da fonte para telas menores */
+    overflow-x: hidden; /* Impede que a tela vá para o lado */
+  }
+
+  header {
+    flex-direction: column; /* Empilha os elementos do cabeçalho */
+    height: auto; /* Permite altura dinâmica */
+    padding: 10px; /* Remove espaçamento lateral */
+    text-align: center;
+  }
+
+  header h2 {
+    display: none; /* Remove o título no responsivo */
+  }
+
+  .search-bar {
+    margin: 10px auto; /* Centraliza a barra de pesquisa */
+    width: 50%; /* Ajusta a largura para telas menores */
+  }
+
+  .grade-musicas {
+    margin-top: 80px; /* Ajusta o espaço para não ficar embaixo do header */
+    padding: 10px; /* Reduz o padding para telas menores */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Ajusta para 2 colunas em telas menores */
+    gap: 15px; /* Espaçamento entre os itens */
+  }
+
+  .item-musica img {
+    width: 100px; /* Reduz o tamanho das imagens */
+    height: 100px;
+  }
+
+  .item-musica p {
+    font-size: 12px; /* Reduz o tamanho da fonte */
+  }
+
+  .voltar img {
+    position: fixed; /* Fixa a seta no canto */
+    top: 10px; /* Ajusta a posição vertical */
+    left: 10px; /* Ajusta a posição horizontal */
+    width: 30px; /* Reduz o tamanho da seta */
+    height: 30px;
+  }
+}

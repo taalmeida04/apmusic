@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../luan santana/css/luan.css">
+</head>
+
+<body>
+    <header>
+        <img src="../imgcantores/luansantana.jpeg" alt="Luan Santana">
+        <h2>Luan Santana</h2>
+
+    </header>
+    <div class="populares">
+        <h2>Populares</h2>
+        <div class="musicaspopulares">
+
+            <ul>1</ul>
+            <a href="../luan santana/vingança.html">
+                <img src="../luan santana/img/Vingança.jpeg">
+
+                <h2>Vingança</h2>
+            </a>
+
+        </div>
+        <div class="musicaspopulares">
+            <ul>2</ul>
+            <a href="../luan santana/acordando o predio.html">
+                <img src="../luan santana/img/Acordando o Prédio.jpg">
+                <h2>Acordando o Prédio</h2>
+            </a>
+        </div>
+        <div class="musicaspopulares">
+            <ul>3</ul>
+            <a href="../luan santana/tudo oque vc quiser.html">
+                <img src="../luan santana/img/Tudo que voce quiser.jpeg">
+                <h2>Tudo Que Você Quiser</h2>
+            </a>
+        </div>
+        <div class="musicaspopulares">
+            <ul>4</ul>
+            <a href="../luan santana/morena.html">
+                <img src="../luan santana/img/Morena.webp">
+                <h2>Morena</h2>
+            </a>
+        </div>
+
+        <div class="musicaspopulares">
+            <ul>5</ul>
+            <a href="../luan santana/te esperando.html">
+                <img src="../luan santana/img/Te esperando.jpeg">
+                <h2>Te Esperando</h2>
+            </a>
+        </div>
+
+    </div>
+    
+
+    <div class="sobre">
+        <h2>Sobre o Cantor</h2>
+        <p>Luan Rafael Domingos Santana (1991) é cantor e compositor brasileiro, de música pop e sertaneja. Ganhou
+            diversos prêmios, entre eles, o Prêmio de Melhor do Ano, em 2009, 2011 e 2013, o Grammy Latino 2010, o Teen
+            Wards Brasil 2010, o Prêmio Multishow de Música Brasileira de 2011 e Meus Prêmios Nick de 2012 e 2013.
+            Recebeu dois discos de Platina pela ABPD, pelos álbuns Luan Santana ao Vivo, no formato de CD e em DVD.
+            Luan Santana nasceu em Campo Grande, Mato Grosso do Sul, no dia 13 de março de 1991. Com três anos já
+            cantava música sertaneja, gênero popular na região, sendo incentivado pela família que lhe deu um violão de
+            presente.
+            Em 2007, Luan Santana subiu ao palco pela primeira vez, na cidade de Bela Vista(MS). Em 2008 gravou, de
+            forma amadora, seu primeiro CD, com as músicas “Vê se Leva a Sério”, “Faz de Conta”, entre outras, que um
+            admirador colocou no YouTube, sendo logo aprovado pelo público, que começou a pedir as músicas nas rádios.
+
+        </p>
+    </div>
+</body>
+<script>
+    const audio = document.getElementById("audio");
+const playPauseBtn = document.getElementById("playPause");
+const progresso = document.getElementById("progresso");
+
+let isPlaying = false;
+
+playPauseBtn.addEventListener("click", () => {
+  if (isPlaying) {
+    audio.pause();
+    playPauseBtn.textContent = "▶";
+  } else {
+    audio.play();
+    playPauseBtn.textContent = "⏸";
+  }
+  isPlaying = !isPlaying;
+});
+
+// Atualizar barra de progresso
+audio.addEventListener("timeupdate", () => {
+  const percent = (audio.currentTime / audio.duration) * 100;
+  progresso.style.width = percent + "%";
+});
+
+// Botões de próximo e anterior (não tem outra faixa mas você pode adicionar)
+document.getElementById("prev").addEventListener("click", () => {
+  audio.currentTime = 0;
+});
+
+document.getElementById("next").addEventListener("click", () => {
+  audio.currentTime = audio.duration;
+});
+</script>
+</html>

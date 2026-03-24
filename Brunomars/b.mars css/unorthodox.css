@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    color: #fff;
+    font-family: Arial, sans-serif;
+
+}
+
+header {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid rgb(78, 78, 78);
+    height: 242px;
+    padding-left: 230px;
+}
+header img{
+    height: 220px;
+    width: 220px;
+    border-radius: 35px;
+}
+header h2{
+    font-size: 40px;
+  position: absolute;
+  left: 670px; 
+  top: 90px;  
+}
+header p {
+  position: absolute;
+  left: 800px;
+  top: 140px;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+header h6 {
+  position: absolute;
+  left: 970px;
+  top: 205px;
+  font-size: 16px;
+  color: #bbbbbb;
+}
+.musicas {
+  padding: 40px 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  background-color: #121212;
+}
+
+.musica {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.musica .numero {
+  color: white;
+  width: 30px;
+  font-size: 16px;
+}
+
+.musica img {
+  width: 70px;
+  height: 70px;
+  background-color: gray;
+  margin: 0 20px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.musica .nome {
+  color: white;
+  font-size: 18px;
+  flex: 1; /* ocupa o espaço restante */
+}
+
+.musica .duracao {
+  color: #ccc;
+  font-size: 14px;
+}
+
+

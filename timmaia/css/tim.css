@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    color: #fff;
+    font-family: Arial, sans-serif;
+
+}
+
+header {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid rgb(78, 78, 78);
+    height: 202px;
+    padding-left: 250px;
+}
+
+header img {
+    width: 200px;
+    height: 200px;
+    border-radius: 75px;
+    object-fit: cover;
+
+
+
+
+}
+
+header h2 {
+    font-size: 38px;
+    padding-left: 40px;
+
+
+}
+
+/* Seção Populares */
+.populares {
+    margin-top: 20px;
+    padding-left: 190px;
+}
+
+.populares h2 {
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    font-size: 28px;
+}
+
+.musicaspopulares {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 30px;
+}
+
+.musicaspopulares ul {
+    list-style: none;
+    font-size: 18px;
+    text-align: center;
+}
+
+.musicaspopulares img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.musicaspopulares h2 {
+    font-size: 18px;
+
+
+}
+
+.musicaspopulares a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #fff;
+    gap: 20px;
+}
+
+
+/* Seção Sobre */
+.sobre {
+    margin-top: 30px;
+
+}
+
+.sobre h2 {
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    font-size: 20px;
+    padding-left: 90px;
+}
+
+.sobre p {
+    margin-top: 20px;
+    margin-bottom: 40px;
+    font-size: 17px;
+    padding-left: 90px;
+}
+@media (max-width: 768px) {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-size: 14px; /* Ajusta o tamanho da fonte para telas menores */
+    overflow-x: hidden; /* Garante que a tela não vá para o lado */
+  }
+
+  header {
+    flex-direction: column; /* Empilha os elementos do cabeçalho */
+    height: auto; /* Permite altura dinâmica */
+    padding: 10px; /* Remove espaçamento lateral */
+    text-align: center;
+  }
+
+  header img {
+    width: 150px; /* Reduz o tamanho da imagem */
+    height: 150px;
+    margin-bottom: 10px; /* Adiciona espaço entre a imagem e o texto */
+  }
+
+  header h2 {
+    font-size: 24px; /* Reduz o tamanho da fonte */
+    padding-left: 0; /* Remove o espaçamento lateral */
+  }
+
+  .populares {
+    padding-left: 10px; /* Encosta no canto */
+    margin-top: 20px;
+    text-align: left; /* Alinha o texto à esquerda */
+  }
+
+  .populares h2 {
+    font-size: 15px; /* Reduz o tamanho da fonte */
+    margin-bottom: 10px;
+  }
+
+  .musicaspopulares {
+    display: flex; /* Alinha os itens em linha */
+    flex-wrap: wrap; /* Permite que os itens quebrem linha */
+    gap: 15px; /* Espaçamento entre os itens */
+    padding-left: 10px; /* Encosta no canto */
+  }
+
+  .musicaspopulares img {
+    width: 80px; /* Mantém o tamanho das imagens */
+    height: 80px;
+  }
+
+  .musicaspopulares ul {
+    font-size: 16px; /* Ajusta o tamanho da fonte */
+    text-align: left; /* Alinha o texto à esquerda */
+  }
+
+  .sobre {
+    padding: 10px; /* Ajusta o espaçamento para telas menores */
+    margin-top: 20px;
+    text-align: left; /* Alinha o texto à esquerda */
+  }
+
+  .sobre h2 {
+    font-size: 18px; /* Reduz o tamanho da fonte */
+    padding-left: 10px; /* Encosta no canto */
+  }
+
+  .sobre p {
+    font-size: 15px; /* Ajusta o tamanho da fonte */
+    padding-left: 10px; /* Encosta no canto */
+  }
+}

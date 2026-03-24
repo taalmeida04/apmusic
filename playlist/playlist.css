@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #121212;
+    color: #fff;
+    font-family: Arial, sans-serif;
+
+}
+
+header {
+    position: relative; /* referência para a seta */
+    display: flex;
+    align-items: center;
+    justify-content: center; /* centraliza capa + título */
+    border-bottom: 2px solid rgb(78, 78, 78);
+    height: 242px;
+    padding: 0 40px;
+}
+
+.voltar {
+    position: absolute;
+    top: 0px;   
+    left: 0px;  /* distância da esquerda */
+}
+
+.voltar img {
+    width: 40px;
+    height: 40px;
+    filter: invert(100%);
+}
+
+header img {
+    height: 220px;
+    width: 220px;
+    border-radius: 35px;
+    margin-right: 20px;
+}
+
+header h2 {
+    font-size: 40px;
+}
+
+header p {
+  position: absolute;
+  left: 800px;
+  top: 140px;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+header h6 {
+  position: absolute;
+  left: 970px;
+  top: 205px;
+  font-size: 16px;
+  color: #bbbbbb;
+}
+.musicas {
+  padding: 40px 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  background-color: #121212;
+}
+
+.musica {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.musica .numero {
+  color: white;
+  width: 30px;
+  font-size: 16px;
+}
+
+.musica img {
+  width: 70px;
+  height: 70px;
+  background-color: gray;
+  margin: 0 20px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.musica .nome {
+  color: white;
+  font-size: 18px;
+  flex: 1; /* ocupa o espaço restante */
+}
+
+.musica .duracao {
+  color: #ccc;
+  font-size: 14px;
+}
+
+
+/* Responsivo */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px; /* Ajusta o tamanho da fonte para telas menores */
+    overflow-x: hidden; /* Impede que a tela vá para o lado */
+  }
+
+  header {
+    flex-direction: column; /* Empilha os elementos do cabeçalho */
+    height: auto; /* Permite altura dinâmica */
+    padding: 20px; /* Ajusta o padding para telas menores */
+    text-align: center; /* Centraliza o conteúdo */
+  }
+
+  header img {
+    width: 150px; /* Reduz o tamanho da imagem */
+    height: 150px;
+    margin-bottom: 10px; /* Adiciona espaço entre a imagem e o texto */
+  }
+
+  header h2 {
+    font-size: 24px; /* Reduz o tamanho da fonte */
+    margin-top: 10px;
+  }
+
+  header p,
+  header h6 {
+    position: static; /* Remove posicionamento absoluto */
+    text-align: center; /* Centraliza o texto */
+    margin-top: 10px;
+    font-size: 14px; /* Reduz o tamanho da fonte */
+  }
+
+  .voltar {
+    top: 10px; /* Ajusta a posição vertical */
+    left: 10px; /* Ajusta a posição horizontal */
+  }
+
+  .voltar img {
+    width: 30px; /* Reduz o tamanho da seta */
+    height: 30px;
+  }
+
+  .musicas {
+    padding: 20px; /* Ajusta o padding para telas menores */
+    gap: 20px; /* Reduz o espaçamento entre as músicas */
+  }
+
+  .musica img {
+    width: 50px; /* Reduz o tamanho das imagens */
+    height: 50px;
+  }
+
+  .musica .numero {
+    font-size: 14px; /* Reduz o tamanho da fonte */
+  }
+
+  .musica .nome {
+    font-size: 16px; /* Ajusta o tamanho da fonte */
+  }
+
+  .musica .duracao {
+    font-size: 12px; /* Reduz o tamanho da fonte */
+  }
+}
+
+@media (max-width: 480px) {
+  header img {
+    width: 120px; /* Reduz ainda mais o tamanho da imagem */
+    height: 120px;
+  }
+
+  header h2 {
+    font-size: 20px; /* Ajusta o tamanho da fonte para telas muito pequenas */
+  }
+
+  .musica img {
+    width: 40px; /* Ajusta o tamanho das imagens */
+    height: 40px;
+  }
+
+  .musica .numero {
+    font-size: 12px; /* Ajusta o tamanho da fonte */
+  }
+
+  .musica .nome {
+    font-size: 14px; /* Ajusta o tamanho da fonte */
+  }
+
+  .musica .duracao {
+    font-size: 10px; /* Ajusta o tamanho da fonte */
+  }
+}

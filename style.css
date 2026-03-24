@@ -1,0 +1,314 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: white;
+  display: flex;
+  height: 80vh;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin-bottom: 20px;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+  background-color: #a74edb;
+  color: #000;
+  transform: translateX(10px);
+  box-shadow: 0 0 10px #ffffff;
+}
+
+
+
+header {
+  position: fixed;
+  top: 0;
+  left: 220px;
+  right: 0;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  z-index: 10;
+  background-color: #121212;
+  border-bottom: 1px solid black;
+
+}
+
+header img {
+  width: 70px;
+  height: 70px;
+}
+
+header h2 {
+  font-size: 25px;
+}
+
+.musicas {
+  margin-left: 220px;
+  margin-right: 0px;
+  margin-top: 60px;
+  padding: 20px;
+  color: white;
+}
+
+.musicas h3 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  justify-content: left;
+}
+
+
+.pagmusicas {
+  display: flex;
+  gap: 60px;
+  padding-bottom: 10px;
+
+
+}
+
+.pagmusicas img {
+  flex: 0 0 auto;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+
+
+}
+
+
+.pagmusicas,
+h2,
+a {
+  text-decoration: none;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  text-align: center;
+
+
+}
+
+.pagmusicas p {
+  font-size: 15px;
+}
+
+.artistarecomendado {
+  margin-left: 220px;
+  margin-top: 5px;
+  padding: 20px;
+  color: white;
+
+
+}
+
+.pagartista {
+  display: flex;
+  gap: 60px;
+
+}
+
+.pagartista img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.pagartista,
+h2 {
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+
+}
+
+.artistarecomendado h3 {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+  font-weight: bold;
+  justify-content: left;
+}
+
+.search-bar {
+  margin-left: 200px;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 5px 10px;
+  width: 350px;
+}
+
+.search-bar input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: rgb(0, 0, 0);
+  padding: 5px;
+}
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+    overflow-x: hidden; /* Impede que a tela vá para o lado */
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 120px; /* Sidebar menor */
+    height: 100vh;
+    padding: 10px;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza os itens */
+  }
+
+  .sidebar ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza os itens */
+  }
+
+  .sidebar ul li {
+    margin-bottom: 20px; /* Espaçamento entre os itens */
+  }
+
+  .sidebar ul li a {
+    font-size: 16px; /* Aumenta o tamanho da fonte */
+    padding: 10px; /* Ajusta o padding para destacar os itens */
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Espaçamento entre ícone e texto */
+    text-align: center; /* Centraliza o texto */
+    border-radius: 10px;
+    transition: 0.3s ease;
+  }
+
+  .sidebar ul li a:hover {
+    background-color: #a74edb;
+    color: #000;
+    transform: scale(1.1); /* Aumenta o item ao passar o mouse */
+    box-shadow: 0 0 10px #ffffff;
+  }
+
+  header {
+    position: fixed;
+    top: 0;
+    left: 120px; /* Ajusta para não sobrepor a sidebar menor */
+    right: 0;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px; /* Reduz o padding no responsivo */
+    background-color: #121212;
+    border-bottom: 1px solid black;
+  }
+
+  header img {
+    width: 50px; /* Reduz o tamanho da imagem */
+    height: 50px;
+  }
+
+  header h2 {
+    font-size: 20px; /* Ajusta o tamanho da fonte */
+  }
+
+  .musicas {
+    margin-left: 120px; /* Ajusta para ocupar o espaço ao lado da sidebar */
+    margin-right: 0;
+    margin-top: 60px;
+    padding: 10px;
+    width: calc(100% - 120px); /* Ajusta a largura para ocupar o espaço restante */
+  }
+
+  .musicas h3 {
+    font-size: 1rem; /* Ajusta o tamanho da fonte */
+    text-align: left; /* Alinha o texto à esquerda */
+  }
+
+  .pagmusicas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Exibe 2 divs por linha */
+    gap: 20px; /* Espaçamento entre as divs */
+    justify-items: center; /* Centraliza os itens */
+  }
+
+  .pagmusicas img {
+    width: 100px; /* Reduz o tamanho das imagens */
+    height: 100px;
+  }
+
+  .artistarecomendado {
+    margin-left: 120px; /* Ajusta para ocupar o espaço ao lado da sidebar menor */
+    margin-top: 20px;
+    padding: 10px;
+    width: calc(100% - 120px); /* Ajusta a largura para ocupar o espaço restante */
+  }
+
+  .artistarecomendado h3 {
+    font-size: 1rem; /* Ajusta o tamanho da fonte */
+    text-align: left; /* Alinha o texto à esquerda */
+  }
+
+  .pagartista {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Exibe 2 divs por linha */
+    gap: 20px; /* Espaçamento entre as divs */
+    justify-items: center; /* Centraliza os itens */
+  }
+
+  .pagartista img {
+    width: 100px; /* Reduz o tamanho das imagens */
+    height: 100px;
+  }
+
+  .search-bar {
+    display: none; /* Remove a barra de pesquisa no responsivo */
+  }
+}

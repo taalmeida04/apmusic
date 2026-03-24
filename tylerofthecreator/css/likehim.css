@@ -1,0 +1,86 @@
+body {
+    background-color: #121212;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    height: 150vh;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid rgb(78, 78, 78);
+    height: 270px;
+
+
+}
+
+header img {
+    border-radius: 20px;
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+
+}
+
+.img {
+    padding-left: 200px;
+
+}
+
+header h2 {
+    font-size: 2.1rem;
+  padding-left: 100px;
+}
+
+.player img {
+    width: 350px;
+    height: 350px;
+
+
+}
+
+.player {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.controles {
+    display: flex;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn {
+    background-color: transparent;
+    border: none;
+    color: white;
+    padding: 14px 18px;
+    font-size: 20px;
+    cursor: pointer;
+
+
+}
+
+
+
+.barra {
+    width: 30%;
+    height: 6px;
+    background: #ffffff;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 0 auto;
+    margin-top: 10px;
+}
+
+.progresso {
+    width: 0%;
+    height: 100%;
+    background: rgb(34, 34, 34);
+
+
+}

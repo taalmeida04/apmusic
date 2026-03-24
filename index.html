@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APMUSIC</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#8a2be2">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Barra Lateral -->
+  <nav class="sidebar">
+
+    <ul>
+
+      <li><a href="./playlist/playlist1.html"><i class="fas fa-music"></i> Playlist 1</a></li>
+      <li><a href="./playlist/playlist2.html"><i class="fas fa-music"></i> Playlist 2</a></li>
+      <li><a href="./playlist/playlist3.html"><i class="fas fa-music"></i> Playlist 3</a></li>
+      <li><a href="./configuraçoes e criaçoes/todas musicas.html"><i class="fas fa-music
+      ..
+      "></i>Musicas</a></li>
+      <li><a href="./configuraçoes e criaçoes/todos artista.html"><i class="fas fa-user"></i> Artistas</a></li>
+
+
+    </ul>
+  </nav>
+
+  <!--Header com logo -->
+  <header class="header">
+    <img src="./imagens/logo.png" alt="Logo APMUSIC">
+    <h2>APMUSIC</h2>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Buscar músicas, artistas...">
+    </div>
+  </header>
+
+
+  <main class="main-content">
+
+    <section class="musicas">
+      <h3>Músicas Recomendadas</h3>
+      <div class="pagmusicas">
+
+
+        <!--Musicas que apareçem nas musicas recomendadas-->
+        <div class="musica" data-name="zóio de lula charlie brown jr">
+          <a href="charlie brown/zoio de lula.html">
+            <img src="charlie brown/img/Zoio de lula.jpeg" alt="Zóio de Lula">
+            <h2>Zoio de Lula</h2>
+           
+          </a>
+        </div>
+
+        <div class="musica" data-name="locked out of heaven bruno mars">
+          <a href="Brunomars/pagmusicas/locked.html">
+            <img src="imagens/brunomars.jpeg" alt="Locked Out of Heaven">
+            <h2>Locked Out of Heaven</h2>
+           
+          </a>
+        </div>
+
+        <div class="musica" data-name="acenda o farol tim maia">
+          <a href="timmaia/acenda o farol.html">
+            <img src="timmaia/img/Acenda o Farol.jpeg" alt="Acenda o Farol">
+            <h2>Acenda o Farol</h2>
+            
+          </a>
+        </div>
+
+        <div class="musica" data-name="like him tyler the creator">
+          <a href="tylerofthecreator/likehim.html">
+            <img src="imagens/like him.avif" alt="Like Him">
+            <h2>Like Him</h2>
+           
+          </a>
+        </div>
+
+        <div class="musica" data-name="mina do condominio seu jorge">
+          <a href="seu jorge/minadocondominio.html">
+            <img src="imagens/mina do condominio.jpeg" alt="Mina do Condomínio">
+            <h2>Mina do Condomínio</h2>
+           
+          </a>
+        </div>
+
+        <!--Musicas Escondidas-->
+        <div class="musica" data-name="24k magic bruno mars" style="display: none;">
+
+          <a href="/Brunomars/pagmusicas/24kmusic.html">
+            <img src="Brunomars/img albuns,pagcantor/24K_Magic.jpg" alt="Capa da música">
+          </a>
+          <span class="nome">24K Magic</span>
+        </div>
+
+        <div class="musica" data-name="chunky bruno mars" style="display: none;">
+          <a href="/Brunomars/pagmusicas/chunky.html">
+            <img src="Brunomars/img albuns,pagcantor/24K_Magic.jpg" alt="Capa da música">
+          </a>
+          <span class="nome">Chunky</span>
+
+        </div>
+        <div class="musica" data-name="perm bruno mars" style="display: none;">
+          <a href="/Brunomars/pagmusicas/perm.html">
+            <img src="Brunomars/img albuns,pagcantor/24K_Magic.jpg" alt="Capa da música">
+          </a>
+          <span class="nome">Perm</span>
+
+        </div>
+        <div class="musica" data-name="that's what i like bruno mars" style="display: none;">
+          <a href="/Brunomars/pagmusicas/That's What I Like.html">
+            <img src="Brunomars/img albuns,pagcantor/24K_Magic.jpg" alt="Capa da música">
+          </a>
+          <span class="nome">That's What I Like</span>
+
+        </div>
+        <div class="musica" data-name="versace on the floor bruno mars" style="display: none;">
+          <a href="/Brunomars/pagmusicas/versace.html">
+            <img src="Brunomars/img albuns,pagcantor/24K_Magic.jpg" alt="Capa da música">
+          </a>
+          <span class="nome">Versace on the Floor</span>
+
+        </div>
+        <div class="musica" data-name="straight up & down bruno mars" style="display: none;">
+          <a href="/Brunomars/pagmusicas/straight.html">
+            <img src="Brunomars/img albuns,pagcantor/24K_Magic.jpg" alt="Capa da música">
+          </a>
+          <span class="nome">Straight up & Down</span>
+
+        </div>
+        <div class="musica" data-name="calling all my lovelies bruno mars" style="display: none;">
+          <a href="/Brunomars/pagmusicas/Calling All My Lovelies.html">
+            <img src="Brunomars/img albuns,pagcantor/24K_Magic.jpg" alt="Capa da música">
+          </a>
+          <span class="nome">Calling All My Lovelies</span>
+
+        </div>
+
+
+        <div class="musica" data-name="finesse bruno mars" style="display: none;">
+          <a href="/Brunomars/pagmusicas/finesse.html">
+            <img src="Brunomars/img albuns,pagcantor/24K_Magic.jpg" alt="Capa da música">
+          </a>
+          <span class="nome">Finesse</span>
+
+        </div>
+        <div class="musica" data-name="too good to say goodbye bruno mars" style="display: none;">
+          <a href="/Brunomars/pagmusicas/toogood.html">
+            <img src="Brunomars/img albuns,pagcantor/24K_Magic.jpg" alt="Capa da música">
+          </a>
+          <span class="nome">Too Good to Say Goodbye</span>
+
+        </div>
+        <div class="musica" data-name="cacos de vidro bk" style="display: none;">
+          <a href="../Bk/cacos de vidro.html">
+            <img src="../Bk/img/cacos de vidro.png">
+            <h2>Cacos de Vidro</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="musica de amor nunca mais bk" style="display: none;">
+          <a href="../Bk/musicaamornuncamais.html">
+            <img src="../Bk/img/bk.webp">
+
+            <h2> Músicas de Amor Nunca Mais</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="poesia acustica #2: sobre  nós bk" style="display: none;">
+          <a href="Bk/sobre nos.html">
+            <img src="Bk/img/poesia acustica 2.jpeg">
+            <h2> Poesia Acústica #2: Sobre Nós</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="amanhecer bk" style="display: none;">
+          <a href="Bk/amanhecer.html">
+            <img src="Bk/img/bk.webp">
+            <h2> Amanhecer</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="planos bk" style="display: none;">
+          <a href="Bk/planos.html">
+            <img src="imagens/planos.jpeg">
+            <h2>Planos</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="billie jean michael jackson" style="display: none;">
+          <a href="../michael jackson/billie jean.html">
+            <img src="../michael jackson/img/Billie Jean.jpg">
+            <h2>Billie Jean</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="they don't care about us michael jackson" style="display: none;">
+          <a href="../michael jackson/they don't care.html">
+            <img src="../michael jackson/img/They Don't Care About Us.jpg">
+            <h2>They Don't Care About Us</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="beat it michael jackson" style="display: none;">
+          <a href="michael jackson/beat it.html">
+            <img src="../michael jackson/img/Beat It.jpg">
+            <h2>Beat It</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="thriller michael jackson" style="display: none;">
+          <a href="../michael jackson/thriller.html">
+            <img src="../michael jackson/img/Thriller.jpg">
+            <h2>Thriller</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="bad michael jackson" style="display: none;">
+          <a href="../michael jackson/bad.html">
+            <img src="../michael jackson/img/Bad.png">
+            <h2>Bad</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="dias de lutas dias de glorias charlie brown jr" style="display: none;">
+
+
+          <a href="../charlie brown/dias de lutas,dias de glorias.html">
+            <img src="../charlie brown/img/dias de lutas,dias de glorias.jpeg ">
+
+            <h2> Dias de Lutas,Dias de Glória</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="só os loucos sabem charlie brown jr" style="display: none;">
+
+          <a href="../charlie brown/só os loucos.html">
+            <img src="../charlie brown/img/so os loucos sabem.jpeg">
+            <h2>Só os Loucos Sabem</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="ela vai voltar(todos os defeitos de uma mulher perfeita) charlie brown jr"
+          style="display: none;">
+
+          <a href="../charlie brown/ela vai voltar.html">
+            <img src="../charlie brown/img/ela vai voltar.jpeg">
+            <h2>Ela Vai Voltar(Todos Os Defeitos de Uma Mulher Perfeita)</h2>
+          </a>
+        </div>
+
+        <div class="musica" data-name="zóio de lula charlie brown jr" style="display: none;">
+
+          <a href="../charlie brown/zoio de lula.html">
+            <img src="../charlie brown/img/Zoio de lula.jpeg">
+            <h2>Zóio de Lula</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="meu novo mundo charlie brown jr" style="display: none;">
+
+          <a href="../charlie brown/meu novo mundo.html">
+            <img src="../charlie brown/img/meu novo mundo.jpeg">
+            <h2>Meu Novo Mundo</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="gostava tanto de você tim maia" style="display: none;">
+          <a href="../timmaia/gostava tanto de vc.html">
+            <img src="../timmaia/img/Você.avif">
+            <h2>Gostava Tanto de Você</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="o descobridor dos setes mares tim maia" style="display: none;">
+
+          <a href="../timmaia/descobridor sete mares.html">
+            <img src="../timmaia/img/O descobridor dos sete mares.jpeg">
+            <h2>O Descobridor Dos Setes Mares</h2>
+          </a>
+        </div>
+
+        <div class="musica" data-name="eu amo você tim maia" style="display: none;">
+
+          <a href="../timmaia/eu amo vc.html">
+            <img src="../timmaia/img/Eu Amo vc.jpeg">
+            <h2>Eu Amo Você</h2>
+          </a>
+        </div>
+
+        <div class="musica" data-name="não quero dinheiro (só quero amar) tim maia" style="display: none;">
+
+          <a href="../timmaia/nao quero dinheiro.html">
+            <img src="../timmaia/img/Não quero dinheiro so quero amar.jpeg">
+
+            <h2>Não Quero Dinheiro(Só Quero Amar)</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="God's Plan Drake" style="display: none;">
+          <a href="../Drake/god'splan.html">
+            <img src="../Drake/img/god's plan.jpeg">
+
+            <h2>God's Plan</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="Hotline Bling Drake" style="display: none;">
+          <a href="../Drake/hotlinebling.html">
+            <img src="../Drake/img/Hotline Bling.jpeg">
+            <h2> Hotline Bling</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="Toosie Slide Drake" style="display: none;">
+          <a href="../Drake/toosie slide.html">
+            <img src="../Drake/img/toosie slide.png">
+            <h2>Toosie Slide</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="One Dance Drake" style="display: none;">
+          <a href="../Drake/one dance.html">
+            <img src="../Drake/img/Hotline Bling.jpeg">
+            <h2> One Dance</h2>
+          </a>
+        </div>
+
+        <div class="musica" data-name="In My Feelings Drake" style="display: none;">
+          <a href="../Drake/in my feelings.html">
+            <img src="../Drake/img/god's plan.jpeg">
+            <h2>In My Feelings</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="Melhor Só Baco Exu Do Blues" style="display: none;">
+          <a href="../Bacoexudoblues/melhor só .html">
+            <img src="../Bacoexudoblues/img/melhor so.jpeg">
+
+            <h2> Melhor Só</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="20 Ligações Baco exu do blues" style="display: none;">
+          <a href="../Bacoexudoblues/20 ligaçoes.html">
+            <img src="../Bacoexudoblues/img/20ligaçoes.avif">
+            <h2> 20 Ligações</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="Flamingos Baco exu do blues" style="display: none;">
+
+          <a href="../Bacoexudoblues/flamingos.html">
+            <img src="../Bacoexudoblues/img/flamingos.jpeg">
+            <h2> Flamingos</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="Me desculpa Jay Z Baco exu do blues" style="display: none;">
+
+          <a href="../Bacoexudoblues/desculpajayz.html ">
+            <img src="../Bacoexudoblues/img/flamingos.jpeg">
+            <h2> Me Desculpa Jay Z</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="Surreal Baco exu do blues" style="display: none;">
+
+          <a href="../Bacoexudoblues/surreal.html">
+            <img src="../Bacoexudoblues/img/surreal.png">
+            <h2>Surreal</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="Construção chico buarque" style="display: none;">
+          <a href="../chico buarque/construção.html">
+            <img src="../chico buarque/img/construcao.webp">
+
+            <h2>Construção</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="Cálice chico buarque" style="display: none;">
+          <a href="../chico buarque/cálice.html">
+            <img src="../chico buarque/img/Cálice.jpg">
+            <h2>Cálice</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="apesar de você chico buarque" style="display: none;">
+          <a href="../chico buarque/apesar de vc.html">
+            <img src="../chico buarque/img/Cálice.jpg">
+            <h2>Apesar de Você</h2>
+          </a>
+        </div>
+
+        <div class="musica" data-name="João e Maria chico buarque" style="display: none;">
+          <a href="../chico buarque/joao e maria.html">
+            <img src="../chico buarque/img/joao e maria.jpg">
+            <h2>João e Maria</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="A Banda chico buarque" style="display: none;">
+          <a href="../chico buarque/a banda.html">
+            <img src="../chico buarque/img/a banda.jpg">
+            <h2>A Banda</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="We Found Love Rihanna" style="display: none;">
+          <a href="../rihanna/we found love.html">
+            <img src="../rihanna/img/We Found Love.jpeg">
+
+            <h2>We Found Love</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="Umbrella rihanna" style="display: none;">
+          <a href="../rihanna/umbrella.html">
+            <img src="../rihanna/img/Umbrella.jpeg">
+            <h2> Umbrella</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="Diamonds rihanna" style="display: none;">
+          <a href="../rihanna/diamonds.html">
+            <img src="../rihanna/img/Diamonds.jpg">
+            <h2>Diamonds</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="Don’t Stop the Music rihanna" style="display: none;">
+          <a href="../rihanna/stop the music.html">
+            <img src="../rihanna/img/Umbrella.jpeg">
+            <h2> Don’t Stop the Music</h2>
+          </a>
+        </div>
+
+        <div class="musica" data-name="Work rihanna" style="display: none;">
+          <a href="../rihanna/work.html">
+            <img src="../rihanna/img/work.jpeg">
+            <h2>Work</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="Amiga da minha mulher seu jorge" style="display: none;">
+          <a href="../seu jorge/amiga da minha mulher.html">
+            <img src="../seu jorge/img/amiga da minha mulher.jpeg">
+
+            <h2>Amiga da Minha Mulher</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="burguesinha seu jorge" style="display: none;">
+          <a href="../seu jorge/burguesinha.html">
+            <img src="../seu jorge/img/Burguesinha,minado condominio etc..avif">
+            <h2> Burguesinha</h2>
+          </a>
+        </div>
+
+        <div class="musica" data-name="felicidade seu jorge" style="display: none;">
+          <a href="../seu jorge/felicidade.html">
+            <img src="../seu jorge/img/Felicidade.jpeg">
+            <h2>Felicidade</h2>
+          </a>
+        </div>
+
+        <div class="musica" data-name="carolina seu jorge" style="display: none;">
+          <a href="../seu jorge/carolina.html">
+            <img src="../seu jorge/img/Carolina.jpeg">
+            <h2>Carolina</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="see you again tyler,the creator" style="display: none;">
+          <a href="../tylerofthecreator/seeyouagain.html">
+            <img src="../imagens/see you again.jpg">
+
+            <h2>See You Again</h2>
+          </a>
+
+        </div>
+
+        <div class="musica" data-name="are we still friends tyler,the creator" style="display: none;">
+          <a href="../tylerofthecreator/are we still friends.html">
+            <img src="../tylerofthecreator/img/are we still.jpeg">
+            <h2>ARE WE STILL FRIENDS?</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="sticky tyler,the creator" style="display: none;">
+          <a href="../tylerofthecreator/sticky.html">
+            <img src="../imagens/like him.avif">
+            <h2>Sticky</h2>
+          </a>
+        </div>
+
+        <div class="musica" data-name="she tyler,the creator" style="display: none;">
+          <a href="../tylerofthecreator/she.html">
+            <img src="../tylerofthecreator/img/She.avif">
+            <h2>She</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="vingança luan santana" style="display: none;">
+          <a href="../luan santana/vingança.html">
+            <img src="../luan santana/img/Vingança.jpeg">
+
+            <h2>Vingança</h2>
+          </a>
+
+        </div>
+        <div class="musica" data-name="acordando o predio luan santana" style="display: none;">
+          <a href="../luan santana/acordando o predio.html">
+            <img src="../luan santana/img/Acordando o Prédio.jpg">
+            <h2>Acordando o Prédio</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="tudo que você quiser luan santana" style="display: none;">
+          <a href="../luan santana/tudo oque vc quiser.html">
+            <img src="../luan santana/img/Tudo que voce quiser.jpeg">
+            <h2>Tudo Que Você Quiser</h2>
+          </a>
+        </div>
+        <div class="musica" data-name="morena luan santana" style="display: none;">
+          <a href="../luan santana/morena.html">
+            <img src="../luan santana/img/Morena.webp">
+            <h2>Morena</h2>
+          </a>
+        </div>
+
+        <div class="musica" data-name="te esperando luan santana" style="display: none;">
+          <a href="../luan santana/te esperando.html">
+            <img src="../luan santana/img/Te esperando.jpeg">
+            <h2>Te Esperando</h2>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="artistarecomendado">
+      <h3>Artistas Recomendados</h3>
+      <div class="pagartista">
+        <a href="./chico buarque/chico.html">
+          <img src="imgcantores/chico buarque.jpg" alt="Chico Buarque">
+          <h2>Chico Buarque</h2>
+        </a>
+        <a href="./timmaia/tim maia.html">
+          <img src="imgcantores/timmaia.jpeg" alt="Tim Maia">
+          <h2>Tim Maia</h2>
+        </a>
+        <a href="./charlie brown/charlie.html">
+          <img src="imgcantores/charliebrownjr.jpeg" alt="charliebrownjr">
+          <h2>Charlie Brown Jr</h2>
+        </a>
+        <a href="./Drake/drake.html">
+          <img src="imgcantores/drake.jpeg" alt="Drake">
+          <h2>Drake</h2>
+        </a>
+        <a href="./rihanna/rihanna.html">
+          <img src="imgcantores/rihanna.jpg" alt="Rihanna">
+          <h2>Rihanna</h2>
+        </a>
+
+      </div>
+      <!-- Script da barra de pesquisa -->
+      <script>
+        const input = document.getElementById('searchInput');
+        const musicas = document.querySelectorAll('.musica');
+
+        input.addEventListener('input', () => {
+          const filtro = input.value.toLowerCase();
+          musicas.forEach(musica => {
+            const nome = musica.getAttribute('data-name').toLowerCase();
+            musica.style.display = nome.includes(filtro) ? 'block' : 'none';
+          });
+        });
+      </script>
+    </section>
+  </main>
+
+
+</body>
+
+</html>

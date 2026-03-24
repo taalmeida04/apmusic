@@ -1,0 +1,180 @@
+body {
+    background-color: #121212;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    height: 150vh;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid rgb(78, 78, 78);
+    height: 270px;
+
+
+}
+
+header img {
+    border-radius: 20px;
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+
+}
+
+.img {
+    padding-left: 200px;
+
+}
+
+header h2 {
+    font-size: 2.1rem;
+  padding-left: 100px;
+}
+
+.player img {
+    width: 350px;
+    height: 350px;
+    border-radius: 20px;
+
+
+
+}
+
+.player {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.controles {
+    display: flex;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn {
+    background-color: transparent;
+    border: none;
+    color: white;
+    padding: 14px 18px;
+    font-size: 20px;
+    cursor: pointer;
+
+
+}
+
+
+
+.barra {
+    width: 30%;
+    height: 6px;
+    background: #ffffff;
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 0 auto;
+    margin-top: 10px;
+}
+
+.progresso {
+    width: 0%;
+    height: 100%;
+    background: rgb(34, 34, 34);
+
+
+}
+/* Responsivo */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px; /* Ajusta o tamanho da fonte para telas menores */
+    overflow-x: hidden; /* Impede que a tela vá para o lado */
+  }
+
+  header {
+    flex-direction: column; /* Empilha os elementos do cabeçalho */
+    height: auto; /* Permite altura dinâmica */
+    text-align: center; /* Centraliza o conteúdo */
+    padding: 20px;
+  }
+
+  .img {
+    padding-left: 0; /* Remove o espaçamento lateral */
+  }
+
+  header img {
+    width: 150px; /* Reduz o tamanho da imagem */
+    height: 150px;
+    margin-bottom: 10px; /* Adiciona espaço entre a imagem e o texto */
+  }
+
+  header h2 {
+    font-size: 1.5rem; /* Reduz o tamanho da fonte */
+    padding-left: 0; /* Remove o espaçamento lateral */
+  }
+
+  .player {
+    flex-direction: column; /* Empilha os elementos do player */
+    margin-top: 20px;
+  }
+
+  .player img {
+    width: 200px; /* Reduz o tamanho da imagem */
+    height: 200px;
+  }
+
+  .controles {
+    display: flex; /* Mantém os botões alinhados como no PC */
+    gap: 20px; /* Espaçamento entre os botões */
+    justify-content: center; /* Centraliza os botões */
+    margin-top: 20px;
+  }
+
+  .btn {
+    font-size: 20px; /* Mantém o tamanho da fonte dos botões */
+    padding: 14px 18px; /* Mantém o padding igual ao PC */
+    background-color: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+
+  .barra {
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto; /* Centraliza a barra */
+  }
+
+  .progresso {
+    height: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  header img {
+    width: 120px; /* Reduz ainda mais o tamanho da imagem */
+    height: 120px;
+  }
+
+  header h2 {
+    font-size: 1.2rem; /* Ajusta o tamanho da fonte para telas muito pequenas */
+  }
+
+  .player img {
+    width: 250px; /* Ajusta o tamanho da imagem do player */
+    height: 250px;
+  }
+
+  .btn {
+    font-size: 20px; /* Mantém o tamanho da fonte dos botões */
+    padding: 14px 18px; /* Mantém o padding igual ao PC */
+  }
+
+  .barra {
+    width: 30%;
+    margin-left: auto;
+    margin-right: auto; /* Centraliza a barra */
+  }
+}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../Bacoexudoblues/css/pagmusicas.css">
+</head>
+<body>
+    <header>
+        <div class="img">
+        <img src="../Bacoexudoblues/img/surreal.png">
+        </div>
+        <h2>Surreal</h2>
+        
+    </header>
+    <div class="player">
+    <img src="../Bacoexudoblues/img/surreal.png">
+    </div>
+    <div class="controles">
+      <button id="prev" class="btn">⏮</button>
+      <button id="playPause" class="btn">▶</button>
+      <button id="next" class="btn">⏭</button>
+    </div>
+
+    <div class="barra">
+      <div id="progresso" class="progresso"></div>
+       
+    </div>
+  </div>
+
+  <audio id="audio">
+    <source src="../musicas/Luísa Sonza, Baco Exu do Blues - Surreal (Áudio Oficial) [H0sTP0mgtdI].mp3"
+      type="audio/mpeg">
+  </audio>
+
+  
+</body>
+<script>
+  
+  const audio = document.getElementById("audio");
+  const playPauseBtn = document.getElementById("playPause");
+  const progresso = document.getElementById("progresso");
+  const btnPrev = document.getElementById("prev");
+  const btnNext = document.getElementById("next");
+
+  let isPlaying = false;
+
+
+  
+  const playlistPages = [
+    "../Bacoexudoblues/20 ligaçoes.html",
+    "../Bacoexudoblues/desculpajayz.html",
+    "../Bacoexudoblues/flamingos.html",
+   
+    "../Bacoexudoblues/surreal.html",
+    
+  ];
+
+  /* ------------------------------
+     2) Detecta em qual página estamos
+     Usa URL absoluto para comparar, então funciona com caminhos relativos.
+  --------------------------------*/
+  function resolveUrl(path) {
+    return new URL(path, location.href).href;
+  }
+
+  const resolvedPages = playlistPages.map(resolveUrl);
+  const currentHref = location.href;
+  let index = resolvedPages.indexOf(currentHref);
+
+  // se não encontrou com href exata, tenta comparar só o pathname (mais tolerante)
+  if (index === -1) {
+    const currentPathname = location.pathname;
+    index = resolvedPages.findIndex(p => (new URL(p).pathname === currentPathname));
+  }
+
+  // se ainda não encontrou, define index = 0 (primeira página) e loga aviso
+  if (index === -1) {
+    console.warn("Página atual não encontrada na playlistPages. Definindo index = 0. Verifique os paths em playlistPages.");
+    index = 0;
+  }
+
+  console.log("Playlist resolvida:", resolvedPages);
+  console.log("Página atual:", currentHref);
+  console.log("Index atual:", index);
+
+  /* ------------------------------
+     3) Play / Pause (mantive seu comportamento)
+  --------------------------------*/
+  playPauseBtn.addEventListener("click", () => {
+    if (isPlaying) {
+      audio.pause();
+      playPauseBtn.textContent = "▶";
+    } else {
+      audio.play();
+      playPauseBtn.textContent = "⏸";
+    }
+    isPlaying = !isPlaying;
+  });
+
+  /* ------------------------------
+     4) Progresso
+  --------------------------------*/
+  audio.addEventListener("timeupdate", () => {
+    if (!audio.duration || isNaN(audio.duration)) return;
+    const percent = (audio.currentTime / audio.duration) * 100;
+    progresso.style.width = percent + "%";
+  });
+
+  /* ------------------------------
+     5) PREV / NEXT -> mudar de página
+  --------------------------------*/
+  btnPrev.addEventListener("click", () => {
+    const prevIndex = (index - 1 + resolvedPages.length) % resolvedPages.length;
+    console.log("Indo para prevIndex:", prevIndex, "->", resolvedPages[prevIndex]);
+    window.location.href = resolvedPages[prevIndex];
+  });
+
+  btnNext.addEventListener("click", () => {
+    const nextIndex = (index + 1) % resolvedPages.length;
+    console.log("Indo para nextIndex:", nextIndex, "->", resolvedPages[nextIndex]);
+    window.location.href = resolvedPages[nextIndex];
+  });
+
+  /* ------------------------------
+     6) Dicas de debug (mostradas no console)
+     - Verifique se os paths em playlistPages estão corretos (relativos ao arquivo atual).
+     - Se estiver usando servidor local, abra o DevTools (F12) e veja os logs.
+  --------------------------------*/
+</script>
+</html>
